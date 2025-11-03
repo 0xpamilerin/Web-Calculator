@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    background-color: rgba(24, 23, 23, 0.596);
+}
+.calculator{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background-color: blue;
+    width: 400px;
+    padding: 5px;
+    border-radius: 5px;
+    
+}
+.calculator .header h2{
+    width: 400px;
+    text-transform: uppercase;
+    padding: 5px;
+    color: bisque;
+}
+.calculator .header input{
+    width: 100%;
+    padding: 5px;
+    font-size: 2rem;
+    font-weight: bolder;
+    text-align: right;
+    border-radius: 3px;
+    border: 1px solid green;
+
+}
+.calculator .header input::placeholder{
+    color: black;
+}
+.calculator .calbody{
+    background-color: blueviolet;
+    border-radius: 3px;
+    margin-top: 3px;
+    border: 1px solid black;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-gap: 3px;
+}
+input[type = 'button']{
+    height: 60px;
+    background-color: black;
+    border-radius: 4px;
+    font-size: 23px;
+    color: aliceblue;
+    cursor: pointer;
+    border: none;
+}
+input[type = 'button']:hover{
+    background-color: yellow;
+    color: red;
+}
+#oper{
+    background-color: yellow;
+    color: red;
+}
+#oper:hover{
+    background-color: red;
+    color: yellow;
+}
+#opera{
+    background-color: aliceblue;
+    color: black;
+    grid-area: 5/3/5/5;
+}
+#opera:hover{
+    background-color: darkblue;
+    color: aliceblue;
+}
+
+.calbody{
+    margin: 10px 0 10px 0;
+}
